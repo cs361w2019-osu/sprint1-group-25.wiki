@@ -1,10 +1,10 @@
 ### User Story 1:
 
-As a user, I want to place my ships, So that I can select where they are deployed on the game board.
+As a user, I want to place my ships in such a way where they don't overlap or hang off the edge of the board, So that I can select where they are deployed on the game board.
 
 ### User Story 2:
 
-As a user, I want to select board squares to attack, So that I can hit my enemy.
+As a user, I want to select board squares to attack, So that I can hit my enemy's ships.
 
 ### User Story 3:
 

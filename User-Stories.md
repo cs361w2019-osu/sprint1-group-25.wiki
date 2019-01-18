@@ -4,12 +4,12 @@ As a user, I want to place my ships, So that I can select where they are deploye
 
 ### User Story 2:
 
-As a user, I want to select board squares to attack, So that.
+As a user, I want to select board squares to attack, So that I can hit my enemy.
 
 ### User Story 3:
 
-As a user, I want to, So that.
+As a user, I want to know if my attack was a hit or a miss, So that I can adjust my strategy accordingly.
 
 ### User Story 4:
 
-As a user, I want to, So that.
+As a user, I want to be able to sink my enemy's ships when I hit all of the ship's squares, So that I might win the game.

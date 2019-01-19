@@ -16,9 +16,30 @@ Confirmation
 
 As a player, I want to select board squares to attack, so that I can hit my enemy's ships.
 
+Conversation
+- It will be clear where the attack is being placed
+- The game won't let players attack in the same spot twice
+- There will be clear feedback on the result of the attack
+
+Confirmation
+- Player clicks square on board
+   - If the spot has already been attacked feedback is given
+   - If the spot is clear then feedback for a miss is given
+   - If the spot is a ship then feedback for a hit or sink is given
+
 ### User Story 3:
 
 As a player, I want to know if my attack was a hit or a miss, so that I can adjust my strategy accordingly.
+
+Conversation
+- It will be clear what the colors of squares mean
+- 
+
+Confirmation
+- Player clicks square on board
+   - If the spot has already been attacked feedback is given
+   - If the spot is clear then the square turns blue
+   - If the spot is a ship then the square turns orange, if sunk it turns red
 
 ### User Story 4:
 

@@ -9,5 +9,6 @@
 8. Indicate what colors of squares mean( miss/hit/sink)
 
 ||maybe||
+
 8. Once all boats are placed, the player can put in coordinates to attack.
 9. Game will recognize if coordinates have been attacked before, allows player to pick a different coordinate.

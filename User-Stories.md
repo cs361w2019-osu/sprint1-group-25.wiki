@@ -55,3 +55,16 @@ Confirmation
     - If the ship has more squares that aren't hit the space turns orange
     - If the ship has no more untouched squares then all of its spaces turn red
 
+### User Story 5:
+
+As a player, I want to be able to play against my computer, and it needs to be able to perform the actions I can perform, so that I might have some form of challenge.
+
+Conversation
+- The computer can place its ships wherever it is valid to do so (i.e. randomly).
+- The computer can select squares as targets (randomly).
+
+Confirmation
+- Computer selects a square
+- If its a hit
+    - If the ship has more squares that aren't hit the space turns orange
+    - If the ship has no more untouched squares then all of its spaces turn red

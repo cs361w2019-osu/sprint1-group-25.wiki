@@ -1,6 +1,6 @@
-### User Story 1:
+### User Story:
 
-As a player, I want to place my ships in such a way where they don't overlap or hang off the edge of the board, so that I can select where they are deployed on the game board.
+As a player, I want to place a minesweeper on the board in such a way where they don't overlap or hang off the edge of the board, so that I can select where they are deployed on the game board.
 
 Conversation
 - It will be clear where the ships are being placed
@@ -12,7 +12,7 @@ Confirmation
 - Player can choose to place horizontally or vertically using the checkbox
 - Player highlights desired spot and gets feedback on whether or not the placement is valid
 
-### User Story 2:
+### User Story:
 
 As a player, I want to select board squares to attack, so that I can hit my enemy's ships.
 
@@ -27,7 +27,7 @@ Confirmation
    - If the spot is clear then feedback for a miss is given
    - If the spot is a ship then feedback for a hit or sink is given
 
-### User Story 3:
+### User Story:
 
 As a player, I want to know if my attack was a hit or a miss, so that I can adjust my strategy accordingly.
 

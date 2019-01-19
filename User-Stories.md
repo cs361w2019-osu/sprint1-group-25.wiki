@@ -44,3 +44,14 @@ Confirmation
 ### User Story 4:
 
 As a player, I want to be able to sink my enemy's ships when I hit all of the ship's squares, so that I might win the game.
+
+Conversation
+- Ships will sink when completely hit
+- Appropriate feedback is given
+
+Confirmation
+- Player clicks square on board
+- If its a hit
+    - If the ship has more squares that aren't hit the space turns orange
+    - If the ship has no more untouched squares then all of its spaces turn red
+

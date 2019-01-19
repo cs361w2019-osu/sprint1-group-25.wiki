@@ -1,15 +1,25 @@
 ### User Story 1:
 
-As a user, I want to place my ships in such a way where they don't overlap or hang off the edge of the board, so that I can select where they are deployed on the game board.
+As a player, I want to place my ships in such a way where they don't overlap or hang off the edge of the board, so that I can select where they are deployed on the game board.
+
+Conversation
+- It will be clear where the ships are being placed
+- The game won't let players place ships incorrectly (overlapping or over the edge)
+- Only the correct number of ships can be placed
+
+Confirmation
+- Player clicks ship type button
+- Player can choose to place horizontally or vertically using the checkbox
+- Player highlights desired spot and gets feedback on whether or not the placement is valid
 
 ### User Story 2:
 
-As a user, I want to select board squares to attack, so that I can hit my enemy's ships.
+As a player, I want to select board squares to attack, so that I can hit my enemy's ships.
 
 ### User Story 3:
 
-As a user, I want to know if my attack was a hit or a miss, so that I can adjust my strategy accordingly.
+As a player, I want to know if my attack was a hit or a miss, so that I can adjust my strategy accordingly.
 
 ### User Story 4:
 
-As a user, I want to be able to sink my enemy's ships when I hit all of the ship's squares, so that I might win the game.
+As a player, I want to be able to sink my enemy's ships when I hit all of the ship's squares, so that I might win the game.

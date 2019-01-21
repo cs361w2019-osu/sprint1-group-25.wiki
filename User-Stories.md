@@ -1,6 +1,6 @@
 ### User Story:
 
-As a player, I want to place a minesweeper on the board in such a way where they don't overlap or hang off the edge of the board, so that I can select where they are deployed on the game board.
+As a player, I want to place a ship on the board, so that I can select where they are deployed on the game board.
 
 Conversation
 - It will be clear where the ships are being placed

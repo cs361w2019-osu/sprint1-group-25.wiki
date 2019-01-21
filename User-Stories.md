@@ -1,4 +1,4 @@
-### User Story:
+### User Story 1:
 
 As a player, I want to place a ship on the board, so that I can select where they are deployed on the game board.
 
@@ -12,7 +12,7 @@ Confirmation
 - Player can choose to place horizontally or vertically using the checkbox
 - Player highlights desired spot and gets feedback on whether or not the placement is valid
 
-### User Story:
+### User Story 2:
 
 As a player, I want to select board squares to attack, so that I can hit my enemy's ships.
 
@@ -27,13 +27,12 @@ Confirmation
    - If the spot is clear then feedback for a miss is given
    - If the spot is a ship then feedback for a hit or sink is given
 
-### User Story:
+### User Story 3:
 
 As a player, I want to know if my attack was a hit or a miss, so that I can adjust my strategy accordingly.
 
 Conversation
 - It will be clear what the colors of squares mean
-- 
 
 Confirmation
 - Player clicks square on board

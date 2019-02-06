@@ -2,16 +2,29 @@
 
 ## Roy
 
-Simple design
+### Simple design
 ![Simple Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/roy_proposal1.jpg)
 
-Medium Design
+### Medium Design
 ![Medium Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/roy_proposal2.jpg)
 
-Busy Design
+### Busy Design
 ![Busy Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/roy_proposal3.jpg)
 
 ## Colin
+
+### 16:9 Mobile Design
+![16:9 Mobile Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/colin_proposal1.jpg)
+
+### 16:9 Monitor Design
+
+https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/colin_proposal2.jpg
+
+### 4:3 Monitor Design
+
+![4:3 Monitor Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/colin_proposal3.jpg)
+
+# Top 3 Selection
 
 Our group has chosen Roy's minimalist design, Roy's Intricate design, and Colin's 16:9 design as candidates for our user interface. 
 

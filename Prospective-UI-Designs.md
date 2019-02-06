@@ -1,3 +1,18 @@
+# Prospective Designs
+
+## Roy
+
+Simple design
+![Simple Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/roy_proposal1.jpg)
+
+Medium Design
+![Medium Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/roy_proposal2.jpg)
+
+Busy Design
+![Busy Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/roy_proposal3.jpg)
+
+## Colin
+
 Our group has chosen Roy's minimalist design, Roy's Intricate design, and Colin's 16:9 design as candidates for our user interface. 
 
 Roy's minimalist interface cleanly divides the web interface into two boards for the player and the opponent.

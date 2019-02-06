@@ -17,11 +17,9 @@
 ![16:9 Mobile Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/colin_proposal1.jpg)
 
 ### 16:9 Monitor Design
-
-https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/colin_proposal2.jpg
+![16:9 Monitor Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/colin_proposal2.jpg)
 
 ### 4:3 Monitor Design
-
 ![4:3 Monitor Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/colin_proposal3.jpg)
 
 # Top 3 Selection

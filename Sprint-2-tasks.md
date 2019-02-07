@@ -10,8 +10,8 @@
 - Create Design Quality Components wiki page
 
 ## Task Evan:
--
--
+- Format tables to remove padding
+- Apply CSS to formalize page text
 -
 
 ## Task Sean:

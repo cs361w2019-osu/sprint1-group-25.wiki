@@ -25,13 +25,13 @@
 ## Evan
 
 ### Vertical design
-![Vertical Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/evan_proposal1.jpg)
+![Vertical Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/evan_proposal1.jpeg)
 
 ### Horizontal design
-![Horizontal Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/evan_proposal2.jpg)
+![Horizontal Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/evan_proposal2.jpeg)
 
 ### Mobile design
-![Mobile Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/evan_proposal3.jpg)
+![Mobile Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/evan_proposal3.jpeg)
 
 # Top 3 Selection
 

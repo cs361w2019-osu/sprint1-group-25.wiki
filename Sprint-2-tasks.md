@@ -1,11 +1,11 @@
 ## Task Roy:
 - Split board
 - Create title
-- indicate which board is player or enemy
+- Indicate which board is player or enemy
 
 ## Task Colin:
 - Create tables for row and column indicators
-- Develop final UI design demo
+- Develop final UI design demos
 - Create Prospective UI Design page
 - Create Design Quality Components wiki page
 

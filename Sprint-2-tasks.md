@@ -4,9 +4,10 @@ Task Roy:
 - indicate which board is player or enemy
 
 Task Colin:
--
--
--
+- Create tables for row and column indicators
+- Develop final UI design demo
+- Create Prospective UI Design page
+- Create Design Quality Components wiki page
 
 Task Evan:
 -

@@ -28,9 +28,9 @@ Our group has chosen Roy's Simple design, Roy's Busy design, and Colin's 16:9 Mo
 
 Roy's Simple interface cleanly divides the web interface into two boards for the player and the opponent.
 
-The elements we intend to adopt from Roy's Busy design include a timer, a turn indicator, and a history of moves.
+An element we intend to adopt from Roy's Busy design include a turn indicator.
 
-Our group will also include elements from Colin's 16:9 Monitor design, specifically a message box or popup, and a move history window.
+Our group will also include elements from Colin's 16:9 Monitor design, specifically a message box or popup box.
 
 # Final Designs
 

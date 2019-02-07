@@ -10,6 +10,9 @@ While using the regular interface, the player clicks directly on the square they
 
 ## Memorability
 
+If a player decides to play the game again, the layout of the blank interface reminds the user they are beginning the game. The simplistic regular interface shows the player what they need to know without extraneous details and the color of the boards make it clear which board the player is operating on.
+
 ## Errors
+
 
 ## Satisfaction

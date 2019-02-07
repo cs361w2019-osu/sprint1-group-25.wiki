@@ -22,6 +22,17 @@
 ### 4:3 Monitor Design
 ![4:3 Monitor Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/colin_proposal3.jpg)
 
+## Evan
+
+### Vertical design
+![Vertical Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/evan_proposal1.jpg)
+
+### Horizontal design
+![Horizontal Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/evan_proposal2.jpg)
+
+### Mobile design
+![Mobile Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/7c79ea4d718dd81681e8e7b8121e21627169e3bc/images/evan_proposal3.jpg)
+
 # Top 3 Selection
 
 Our group has chosen Roy's Simple design, Roy's Busy design, and Colin's 16:9 Monitor design as candidates for our user interface. 

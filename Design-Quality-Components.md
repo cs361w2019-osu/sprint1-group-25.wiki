@@ -14,5 +14,15 @@ If a player decides to play the game again, the layout of the blank interface re
 
 ## Errors
 
+### Blank Design
+* A user might attempt to start the game while not having placed all of the ships: the "Start" button will appear gray until the user fulfills the board requirements.
+* A user might attempt to place ships over the edge of the board: an error message will be displayed in a pop-up describing the invalid action.
+
+### Regular Design
+* A user might attempt to click on their own board: an error message will be displayed in a pop-up describing the invalid action.
+* A user might attempt to click on a square which has already been clicked: an error message will be displayed in a pop-up describing the invalid action upon a click.
+
+### Error Design
+No error conditions exist for this design, it simply displays the error messages in a pop-up.
 
 ## Satisfaction

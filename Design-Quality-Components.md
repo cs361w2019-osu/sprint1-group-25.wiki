@@ -1,9 +1,10 @@
-# Learnability
+# Design Quality Components
+## Learnability
 
-# Efficiency
+## Efficiency
 
-# Memorability
+## Memorability
 
-# Errors
+## Errors
 
-# Satisfaction
+## Satisfaction

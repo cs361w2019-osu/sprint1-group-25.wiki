@@ -6,6 +6,8 @@ The simple minimalist layout contributes to the ease of learning our interface. 
 
 ## Efficiency
 
+While using the regular interface, the player clicks directly on the square they intend to attack. A popup message will alert the player if they clicked an invalid position or if they won the game. The error message continue button is placed in the center of the screen, reducing the distance a user must move their mouse.
+
 ## Memorability
 
 ## Errors

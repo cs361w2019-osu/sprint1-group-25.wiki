@@ -34,8 +34,12 @@ Our group will also include elements from Colin's 16:9 Monitor design, specifica
 
 # Final Designs
 
-## Blank Interface
+## Blank Design
 
-## Regular Interface
+![Blank Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/4bd28e75ae12d134dfeacd088fcf41d8544e17a0/images/final_blank.jpg)
 
-## Error Interface
+## Regular Design
+![Regular Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/4bd28e75ae12d134dfeacd088fcf41d8544e17a0/images/final_regular.jpg)
+
+## Error Design
+![Error Design](https://github.com/cs361w2019-osu/sprint1-group-25/raw/4bd28e75ae12d134dfeacd088fcf41d8544e17a0/images/final_error.jpg)

@@ -26,3 +26,5 @@ If a player decides to play the game again, the layout of the blank interface re
 No error conditions exist for this design, it simply displays the error messages in a pop-up.
 
 ## Satisfaction
+
+As we are using very basic colors and grids for our design, the user satisfaction will not be as high as for game with intricate shapes and icons. However, the simplistic and intuitive interface provides adequate satisfaction for users.

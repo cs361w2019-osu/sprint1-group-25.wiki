@@ -1,1 +1,9 @@
-To be continued..
+# Learnability
+
+# Efficiency
+
+# Memorability
+
+# Errors
+
+# Satisfaction

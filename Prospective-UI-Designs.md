@@ -31,3 +31,11 @@ Roy's Simple interface cleanly divides the web interface into two boards for the
 The elements we intend to adopt from Roy's Busy design include a timer, a turn indicator, and a history of moves.
 
 Our group will also include elements from Colin's 16:9 Monitor design, specifically a message box or popup, and a move history window.
+
+# Final Designs
+
+## Blank Interface
+
+## Regular Interface
+
+## Error Interface

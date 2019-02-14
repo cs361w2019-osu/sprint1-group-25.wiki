@@ -12,24 +12,30 @@ Confirmation
 
 ### User Story 2:
 
-As a user, I want to [blank], so that I can [blank].
-
+As a user, I want minesweepers to have captain's quarters, so that they may be sunk with one hit.
+- When the captain's quarters are hit, the ship should sink immediately
 Conversation
+- The location of the captain's quarters should be randomly generated out of the two occupied squares
 
 Confirmation
 
 ### User Story 3:
 
-As a user, I want to [blank], so that I can [blank].
+As a user, I want destroyers to have captain's quarters, so that they may be sunk with two hits.
 
 Conversation
+- The location of the captain's quarters should be the middle of the three occupied squares.
+- When the captain's quarters are hit, a miss should be indicated on the first hit.
 
 Confirmation
 
+
 ### User Story 4:
 
-As a user, I want to [blank], so that I can [blank].
+As a user, I want battleships to have captain's quarters, so that they may be sunk with two hits.
 
 Conversation
+- The location of the captain's quarters should be randomly generated from the middle two of all four occupied squares.
+- When the captain's quarters are hit, a miss should be indicated on the first hit.
 
 Confirmation

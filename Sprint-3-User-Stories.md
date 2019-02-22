@@ -15,7 +15,7 @@ As a user, I want to press a button, so that I can trigger the game's sonar feat
 As a user, I want minesweepers to have captain's quarters, so that they may be sunk with one hit.
 
 ### Conversation
-- The location of the captain's quarters should be randomly generated out of the two occupied squares
+- The location of the captain's quarters should be the first square.
 - When the captain's quarters are hit, the ship should sink immediately
 
 ### Confirmation

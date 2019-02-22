@@ -40,5 +40,5 @@ As a user, I want battleships to have captain's quarters, so that they may be su
 - When the captain's quarters are hit, a miss should be indicated on the first hit.
 
 ### Confirmation
-- The location of the captain's quarters should be one of the middle two squares and randomly assigned.
+- The location of the captain's quarters should be square 1 for minesweeper, square 2 for destroyer, and square 3 for battleship.
 - When the captain's quarters are hit, a miss should be indicated on the first hit.

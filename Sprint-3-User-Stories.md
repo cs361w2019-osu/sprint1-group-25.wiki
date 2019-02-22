@@ -26,8 +26,9 @@ As a user, I want minesweepers to have captain's quarters, so that they may be s
 As a user, I want destroyers to have captain's quarters, so that they may be sunk with two hits.
 
 ### Conversation
-- The location of the captain's quarters should be the middle of the three occupied squares.
-- When the captain's quarters are hit, a miss should be indicated on the first hit.
+- The location of the captain's quarters is the middle of the three occupied squares.
+- When the captain's quarters are hit, a miss is indicated on the first hit.
+- On the second hit, the ship is shown as sunk.
 
 ### Confirmation
 
@@ -36,9 +37,10 @@ As a user, I want destroyers to have captain's quarters, so that they may be sun
 As a user, I want battleships to have captain's quarters, so that they may be sunk with two hits.
 
 ### Conversation
-- The location of the captain's quarters should be randomly generated from the middle two of all four occupied squares.
+- The location of the captain's quarters should be the third square from the top or left (depending if ship is vertical).
 - When the captain's quarters are hit, a miss should be indicated on the first hit.
 
 ### Confirmation
-- The location of the captain's quarters should be square 1 for minesweeper, square 2 for destroyer, and square 3 for battleship.
-- When the captain's quarters are hit, a miss should be indicated on the first hit.
+- The location of the captain's quarters is the third square from the top or left.
+- When the captain's quarters are hit, a miss is indicated on the first hit.
+- On the second hit, the ship is shown as sunk.

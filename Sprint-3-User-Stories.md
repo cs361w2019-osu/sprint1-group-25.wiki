@@ -1,6 +1,6 @@
 ## User Story 1:
 
-As a user, I want to press a button, so that I can trigger the game's sonarr feature.
+As a user, I want to press a button, so that I can trigger the game's sonar feature.
 
 ### Conversation
 - It will be clear when the user is in Sonarr mode.

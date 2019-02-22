@@ -3,12 +3,12 @@
 As a user, I want to press a button, so that I can trigger the game's sonar feature.
 
 ### Conversation
-- It will be clear when the user is in Sonarr mode.
-- The sonarr mode should NOT be enabled by default.
+- It will be clear when the user is in Sonar mode.
+- The sonar mode should NOT be enabled by default.
 
 ### Confirmation
-- An indicator will show whether the user is attempting to place a sonarr beacon.
-- The sonarr indicator will be cleared once a map position has been selected.
+- An indicator will show whether the user is attempting to place a sonar beacon.
+- The sonar indicator will be cleared once a map position has been selected.
 
 ## User Story 2:
 
@@ -19,6 +19,7 @@ As a user, I want minesweepers to have captain's quarters, so that they may be s
 - When the captain's quarters are hit, the ship should sink immediately
 
 ### Confirmation
+- The minesweeper shows up as sunk when the captain's quarters are hit.
 
 ## User Story 3:
 
@@ -39,3 +40,5 @@ As a user, I want battleships to have captain's quarters, so that they may be su
 - When the captain's quarters are hit, a miss should be indicated on the first hit.
 
 ### Confirmation
+- The location of the captain's quarters should be one of the middle two squares and randomly assigned.
+- When the captain's quarters are hit, a miss should be indicated on the first hit.

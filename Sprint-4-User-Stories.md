@@ -12,11 +12,15 @@ As a user, I want to press a button, so that I can trigger the game's space lase
 
 ## User Story 2:
 
+As a user, I want to press a button, so that I can move ships on the board.
+
 ### Conversation
 
 ### Confirmation
 
 ## User Story 3:
+
+As a user, I want to press a button, so that I can place a submarine on the board.
 
 ### Conversation
 

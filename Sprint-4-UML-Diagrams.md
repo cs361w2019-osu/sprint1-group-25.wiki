@@ -7,4 +7,5 @@
 
 ## Sprint 4 State Diagram
 ![](https://github.com/cs361w2019-osu/sprint1-group-25/blob/master/images/evan-uml.png)
+by Evan Hopper-Moore
 ## Sprint 4 Sequence Diagram
